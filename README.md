@@ -1,10 +1,7 @@
 # pigment-palette-notebook
 
-A creative learning application for pigments, colour relationships, palette making and painting materials.
+![Pigment Palette Notebook: pigments, mixing, light and surface](assets/pigment-notebook-cover.svg)
 
-## Product foundation
-- [Product charter](PRODUCT_CHARTER.md)
-- [Initial feature scope](INITIAL_FEATURE_SCOPE.md)
-- [Technical foundation](TECHNICAL_FOUNDATION.md)
+A creative learning application and research notebook for pigments, colour relationships, palette making and painting materials.
 
-The project aims to make pigment and colour knowledge understandable through source-backed records, practical exercises and accessible visual tools. Material and safety claims must be supported by reliable sources.
+Entries connect material identity, composition, historical use, handling, permanence, toxicity and source provenance. Mixing explorations are learning aids, not substitutes for material safety data or conservation advice.
